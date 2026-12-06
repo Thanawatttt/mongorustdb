@@ -1,0 +1,17 @@
+[package]
+name = "mongod"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MongoDB-compatible Rust database server"
+
+[[bin]]
+name = "rustmongod"
+path = "src/main.rs"
+
+[dependencies]
+bson.workspace = true
+wire-protocol.workspace = true
+server.workspace = true
+tokio.workspace = true
+parking_lot.workspace = true

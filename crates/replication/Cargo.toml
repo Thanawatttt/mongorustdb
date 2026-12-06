@@ -1,0 +1,13 @@
+[package]
+name = "mongo-repl"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Oplog and change-stream replication architecture for the Rust MongoDB engine"
+
+[lib]
+name = "replication"
+path = "src/lib.rs"
+
+[dependencies]
+bson.workspace = true

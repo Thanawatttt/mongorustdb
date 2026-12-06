@@ -1,0 +1,21 @@
+[package]
+name = "mongo-auth"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SCRAM-SHA-1/SCRAM-SHA-256 authentication and MongoDB role-based authorization"
+
+[lib]
+name = "auth"
+path = "src/lib.rs"
+
+[dependencies]
+bson.workspace = true
+sha2.workspace = true
+sha1.workspace = true
+md-5.workspace = true
+hmac.workspace = true
+pbkdf2.workspace = true
+base64.workspace = true
+rand.workspace = true
+parking_lot.workspace = true

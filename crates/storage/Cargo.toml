@@ -1,0 +1,22 @@
+[package]
+name = "mongo-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Persistent, WAL-backed document storage engine with crash recovery and compaction"
+
+[lib]
+name = "storage"
+path = "src/lib.rs"
+
+[dependencies]
+bson.workspace = true
+indexing.workspace = true
+monitoring.workspace = true
+query-engine.workspace = true
+parking_lot.workspace = true
+crc32fast.workspace = true
+hex.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

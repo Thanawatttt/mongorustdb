@@ -1,0 +1,12 @@
+[package]
+name = "mongo-bson"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Native BSON 1.1 implementation with MongoDB-compatible comparison semantics"
+
+[lib]
+name = "bson"
+path = "src/lib.rs"
+
+[dependencies]

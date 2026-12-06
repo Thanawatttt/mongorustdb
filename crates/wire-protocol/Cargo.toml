@@ -1,0 +1,13 @@
+[package]
+name = "mongo-wire"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MongoDB wire protocol (OP_MSG, OP_QUERY, OP_REPLY, OP_COMPRESSED)"
+
+[lib]
+name = "wire_protocol"
+path = "src/lib.rs"
+
+[dependencies]
+bson.workspace = true

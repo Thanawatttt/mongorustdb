@@ -1,0 +1,29 @@
+[package]
+name = "mongo-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MongoDB-compatible command server, sessions, cursors and transactions"
+
+[lib]
+name = "server"
+path = "src/lib.rs"
+
+[dependencies]
+bson.workspace = true
+wire-protocol.workspace = true
+query-engine.workspace = true
+indexing.workspace = true
+storage.workspace = true
+aggregation.workspace = true
+auth.workspace = true
+replication.workspace = true
+monitoring.workspace = true
+parking_lot.workspace = true
+rand.workspace = true
+hex.workspace = true
+crc32fast.workspace = true
+base64.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
